@@ -28,6 +28,7 @@ extra_css:
 
 nav:
   - Home: index.md
+  - recipes/chipotle-yogurt-chicken.md
   - recipes/gennaros-chicken.md
   - recipes/gochujang-salmon-bowls.md
   - recipes/lahmacun.md
