@@ -4,7 +4,8 @@ _Serves 2._
 
 ## Ingredients
 
-- Coconut milk: 1 can (13.5 oz / 400 mL), unshaken
+- Coconut milk: 400 mL / 1⅔ cups
+- Neutral oil: 1 Tbsp
 - Red curry paste: 2–3 Tbsp, to taste
 - Chicken thighs, sliced, or silken tofu, in large pieces: 8–10 oz
 - Bell pepper: 1, sliced
@@ -24,8 +25,8 @@ _Serves 2._
 2. Slice the bell pepper.
 
 ### 2. Bloom the Paste
-1. Scoop the thick coconut cream from the top of the unshaken can into a wok or pan over medium heat (skip if the can hasn't separated; use a splash of the coconut milk instead).
-2. Add the curry paste and cook, stirring, until fragrant and the oil starts to separate, 2–3 minutes.
+1. Heat the oil in a wok or pan over medium heat. Add the curry paste and fry, stirring, until fragrant and a shade darker, 1–2 minutes.
+2. Add about ¼ cup of the coconut milk and cook, stirring, until it thickens and oil starts to pool at the edges, 2–3 minutes.
 
 ### 3. Cook
 1. If using chicken, add it now and stir until coated and the outside is no longer pink.
@@ -42,3 +43,6 @@ _Serves 2._
 
 ### 6. Serve
 Serve hot over jasmine rice.
+
+## Notes
+- **Leftover coconut milk:** refrigerate the opened box and use it within about 5 days (check the carton), or freeze it in measured portions.
