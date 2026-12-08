@@ -85,6 +85,7 @@ nav:
       - recipes/WIP/purple-rice-and-beans.md
       - recipes/WIP/sheet-pan-chicken-parm.md
       - recipes/WIP/simple-cassoulet.md
+      - recipes/WIP/white-bean-and-greens-cassoulet.md
 
 markdown_extensions:
   - tables
