@@ -5,8 +5,11 @@ Unless a recipe calls for something specific, assume these staples (what we stoc
 - Salt: Diamond Crystal kosher salt
 - Stock/broth: Better Than Bouillon (chicken and beef varieties on hand)
 - Thai curry paste: Mae Ploy
+- Coconut milk: boxed (UHT carton), not canned
 
 Don't spell out the brand in ingredient lists — just write "butter", "salt", "chicken stock", etc. But write the method as if these specific staples are being used: account for the fact that Diamond Crystal is less salty by volume than table salt or Morton's kosher, and that Better Than Bouillon is itself well-salted. This affects things like how much salt to add and when, and whether a recipe's original seasoning steps need adjusting.
+
+Boxed coconut milk is homogenized, so it never separates into a layer of thick cream the way canned does. Don't write steps that scoop cream off the top or "crack" the cream; bloom curry paste in a little oil instead, then add the coconut milk. Give amounts in mL or cups rather than "1 can".
 
 # Meal Prep
 
