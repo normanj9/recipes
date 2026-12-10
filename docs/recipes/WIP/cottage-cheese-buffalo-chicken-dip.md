@@ -1,12 +1,12 @@
 # Cottage Cheese Buffalo Chicken Dip
 
-_Adapted from @braydon.eats on Instagram, with more buffalo sauce and ranch powder. No-bake, served cold._
+_Adapted from @braydon.eats on Instagram, with more buffalo sauce and chicken, plus ranch powder. No-bake, served cold._
 
 ## Ingredients
 
 - 454 g / 2 cups 2% cottage cheese (one 16 oz tub)
 - 60–80 g / ¼–⅓ cup buffalo sauce
-- 45–70 g / ⅓–½ cup shredded cooked chicken (rotisserie works great)
+- 140 g / 1 cup shredded cooked chicken, chopped small (rotisserie works great)
 - 9 g / 1 tbsp ranch seasoning powder
 - 15–30 g / 1–2 green onions, thinly sliced
 - Freshly cracked black pepper
