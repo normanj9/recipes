@@ -49,7 +49,7 @@ Heat the olive oil in a wide Dutch oven (5½ quarts or larger) over medium heat.
 ### 3. Build the Braise
 Pour in the wine and scrape up anything stuck to the bottom, then let it reduce by about half, 1–2 minutes. Add the stock, thyme, rosemary, bay leaves, parmesan rind (if using), and the beans. Bring to a simmer.
 
-Scoop out about 1½ cups of the beans with a little liquid, mash them to a rough paste with a fork or potato masher, and stir them back in. This is what gives the braise its creamy body without any meat or fat. Simmer uncovered 10 minutes so the beans take on the flavor of the aromatics.
+Scoop out about ½ cup of the beans with a little liquid, mash them to a rough paste with a fork or potato masher, and stir them back in. This gives the braise some creamy body without any meat or fat. Keep it to ½ cup: the crust that gets stirred in during baking thickens it a lot more. Simmer uncovered 10 minutes so the beans take on the flavor of the aromatics.
 
 ### 4. Add the Greens and Season
 Stir in the kale a few handfuls at a time, letting each batch wilt before adding the next, about 3 minutes total. Fish out the herb stems, bay leaves, and parmesan rind.
@@ -68,4 +68,4 @@ Rest 10 minutes; the liquid thickens as it cools slightly. Serve in shallow bowl
 - **Timing:** about 30 minutes on the stove and 40 in the oven. To make it faster on a weeknight, do steps 2–4 the night before, refrigerate, then warm it on the stove until simmering and continue with step 5.
 - **Leftovers:** keeps 4 days in the fridge. The crust softens in storage. To bring it back, reheat portions in an oven-safe dish at 375°F with a fresh handful of crumbs for 15–20 minutes, or microwave with a splash of water and skip the crunch. The braise freezes well for up to 3 months without the crust.
 - **Optional protein:** it's a full meal as is (about 4 cans of beans across 4–6 servings), but a jammy egg or some shredded sous vide chicken works on top of a leftover bowl.
-- Not yet tested. Confirm the liquid level and bake times.
+- **Test log:** first cook (Dec 2026) with 1½ cups mashed came out delicious but too thick, more porridge than stew. Mashing cut to ½ cup; everything else unchanged. Next cook: check the texture, then the liquid level and crust color.
