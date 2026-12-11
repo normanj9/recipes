@@ -1,11 +1,11 @@
 # Chipotle Chicken Bacon Ranch Lavash Wraps
 
-_An original meal-prep recipe. The chicken marinade is built on the [Chile Rojo Base](../sauces/chile-rojo-base.md), with chipotle and Mama Lil's peppers added. Makes 5 lunches. The components are prepped ahead and each wrap is made to order._
+_An original meal-prep recipe. The chicken marinade is built on the [Chile Rojo Base](../../sauces/chile-rojo-base.md), with chipotle and Mama Lil's peppers added. Makes 5 lunches. The components are prepped ahead and each wrap is made to order._
 
 ## Ingredients
 
 ### Chipotle Chile Rojo Marinade
-- 60g (1/4 cup) [Chile Rojo Base](../sauces/chile-rojo-base.md), thawed (about 4 of the 2x2 squares)
+- 60g (1/4 cup) [Chile Rojo Base](../../sauces/chile-rojo-base.md), thawed (about 4 of the 2x2 squares)
 - 3 chipotles in adobo, finely minced, plus 15ml (1 tbsp) adobo sauce from the can
 - 30ml (2 tbsp) oil from the Mama Lil's jar
 - 30ml (2 tbsp) apple cider vinegar
@@ -23,7 +23,7 @@ _An original meal-prep recipe. The chicken marinade is built on the [Chile Rojo 
 ### Toppings (prepped ahead)
 - 150g (about 3 cups) shredded romaine hearts or iceberg
 - 70g (about 1/3 cup) Mama Lil's peppers, drained and roughly chopped
-- Pickled red onion (optional, see [Taco Salads](../meal-prep/taco-salads.md#1-pickle-the-onion) for the method)
+- Pickled red onion (optional, see [Taco Salads](../../meal-prep/taco-salads.md#1-pickle-the-onion) for the method)
 
 ### Day-of (per wrap)
 - 2 strips bacon

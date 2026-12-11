@@ -14,3 +14,12 @@ Boxed coconut milk is homogenized, so it never separates into a layer of thick c
 # Meal Prep
 
 Meal-prep recipes are never pre-assembled. Prep components ahead (proteins cooked, sauces made, veggies shredded/chopped, each stored separately), then write the method so the meal is finished and assembled to order on the day it's eaten: reheat proteins, cook anything that's best fresh (e.g. bacon, eggs), warm breads/wraps, then assemble. Split the method into a prep-day section and a day-of section.
+
+# WIP Recipes
+
+Recipes that aren't accepted as done live under `docs/recipes/WIP/`, split by stage:
+
+- `WIP/to-try/`: drafted but never cooked. New recipes start here.
+- `WIP/testing/`: cooked at least once and still being tuned. Keep a **Test log** line in the recipe's Notes with what changed after each cook.
+
+Move a recipe from to-try to testing after its first cook. When it's accepted as done, move it out of WIP into its category folder (or the top level), drop the test notes, and update the `nav` in `mkdocs.yml` plus any relative links into or out of the file.
