@@ -19,7 +19,7 @@ _An original recipe, built for weekly lunch prep in the rice cooker._
 - Salt, to taste after cooking
 
 ### To Serve
-- [Garlic Yogurt Sauce](../sauces/garlic-yogurt-sauce.md)
+- [Garlic Yogurt Sauce](../../sauces/garlic-yogurt-sauce.md)
 - 3 eggs per bowl, made into an omelette daily
 - Butter, for the omelette
 - Salt, for the omelette

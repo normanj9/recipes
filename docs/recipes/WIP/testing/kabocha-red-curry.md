@@ -1,6 +1,6 @@
 # Thai Red Curry with Kabocha
 
-_Adapted from my [Thai Red Curry](../thai-red-curry.md), with kabocha as the main and protein optional. Uses a whole 1 L box of coconut milk. Serves 4–6: dinner for two, plus leftovers._
+_Adapted from my [Thai Red Curry](../../thai-red-curry.md), with kabocha as the main and protein optional. Uses a whole 1 L box of coconut milk. Serves 4–6: dinner for two, plus leftovers._
 
 ## Ingredients
 

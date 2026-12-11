@@ -57,15 +57,22 @@ Our grocery list is in Apple Reminders. In a Claude app chat, Claude can add ite
 
 **Credit sources honestly.** Write "Adapted from …" only when the source was actually read; otherwise call it an original recipe and name the technique it draws on. Claude can't fetch Serious Eats, which blocks its crawler, so for a Serious Eats adaptation, ask us to paste the recipe.
 
-**New recipes go in WIP.** Put the file in `docs/recipes/WIP/`, add it to the WIP section of `mkdocs.yml` in alphabetical order, and end the notes with a "Not yet tested" line saying what to confirm.
+**New recipes go in WIP.** Recipes that aren't accepted as done live under `docs/recipes/WIP/`, split by stage:
 
-**Testing.** After we cook something, replace the "Not yet tested" line with a dated **Test log** bullet saying:
+- `WIP/to-try/`: drafted but never cooked.
+- `WIP/testing/`: cooked at least once and still being tuned.
+
+Put a new recipe in `docs/recipes/WIP/to-try/`, add it to the WIP → To Try section of `mkdocs.yml` in alphabetical order, and end the notes with a "Not yet tested" line saying what to confirm.
+
+**Testing.** After the first cook, move the recipe from `WIP/to-try/` to `WIP/testing/` (and in the `mkdocs.yml` nav). Each time we cook it, replace the "Not yet tested" line, or update the existing **Test log**, with a dated bullet saying:
 
 - what worked
 - what changed and why
 - what to check on the next cook
 
 Change one variable at a time between cooks unless we say otherwise. Keep a dish's traditional technique (e.g. breaking and stirring in a cassoulet crust) and adjust other things around it.
+
+**Accepting a recipe.** When we say a recipe is done, move it out of WIP into its category folder (or the top level), drop the test notes, and update the `nav` in `mkdocs.yml`. Whenever a file moves, fix relative links into and out of it.
 
 **Leftover-friendly mains.** Anything that wilts or goes soggy is added fresh to each meal rather than stored with the batch: tender greens, herbs, fresh toppings, a splash of fresh coconut milk. Write a reheat step that covers it.
 

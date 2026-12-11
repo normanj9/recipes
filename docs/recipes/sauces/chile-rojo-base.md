@@ -54,11 +54,11 @@ _Original recipe. Sized for half of a 1 lb bag of each chile. Makes about 7–8�
 | Enchilada sauce | See [Enchilada sauce](enchilada-sauce.md)                      |
 | Chilaquiles     | Thin with 3/4 cup stock; add splash lime juice                |
 | Chile colorado  | Add 1 tsp cumin, 1 tsp vinegar; braise meat directly in sauce |
-| Arroz rojo      | 1 cube stirred into rice before adding stock — see [Arroz rojo](../WIP/arroz-rojo.md) |
+| Arroz rojo      | 1 cube stirred into rice before adding stock — see [Arroz rojo](../WIP/testing/arroz-rojo.md) |
 | Frijoles        | 1 cube added to pot after beans are cooked through            |
 | Tinga           | Thin with 1/2 cup stock; add 1 chipotle in adobo              |
 | Adobo/marinade  | Add 2 tbsp vinegar, 1 tbsp sugar, 2 chipotles in adobo        |
-| Chipotle chicken marinade | See [Chipotle Chicken Bacon Ranch Wraps](../WIP/chipotle-chicken-bacon-ranch-wraps.md) |
-| Camarones a la diabla | See [Camarones a la Diabla](../WIP/camarones-a-la-diabla.md) |
+| Chipotle chicken marinade | See [Chipotle Chicken Bacon Ranch Wraps](../WIP/to-try/chipotle-chicken-bacon-ranch-wraps.md) |
+| Camarones a la diabla | See [Camarones a la Diabla](../WIP/to-try/camarones-a-la-diabla.md) |
 | Taco meat       | See [Taco Salad Meal Prep](../meal-prep/taco-salads.md)        |
 | Chilorio sauce  | See [Chilorio sauce](chilorio-sauce.md)                        |
