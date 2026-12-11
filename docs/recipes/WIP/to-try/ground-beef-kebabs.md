@@ -21,7 +21,7 @@ _Adapted from the Easy Oven Baked Ground Beef Kebabs recipe on Explore Cook Eat.
 
 ### To Serve
 - 120 g / 2 rounds Greek pita, warmed
-- [Garlic yogurt sauce](../sauces/garlic-yogurt-sauce.md)
+- [Garlic yogurt sauce](../../sauces/garlic-yogurt-sauce.md)
 
 ---
 
