@@ -1,5 +1,5 @@
 # Cornbread Loaf
-_Adapted from the Skillet Cornbread recipe, converted for a 9x5-inch loaf pan. Baked at 400°F so it can share the oven with the [sous vide ribs](../sous-vide/sous-vide-pork-ribs.md) finish._
+_Adapted from the Skillet Cornbread recipe, converted for a 9x5-inch loaf pan. Baked at 400°F so it can share the oven with the [sous vide ribs](../../sous-vide/sous-vide-pork-ribs.md) finish._
 
 ## Ingredients
 

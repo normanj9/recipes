@@ -1,6 +1,6 @@
 # Camarones a la Diabla
 
-_Original recipe, built on [Chile Rojo Base](../sauces/chile-rojo-base.md). Serves 2._
+_Original recipe, built on [Chile Rojo Base](../../sauces/chile-rojo-base.md). Serves 2._
 
 ## Ingredients
 
@@ -58,4 +58,4 @@ _Original recipe, built on [Chile Rojo Base](../sauces/chile-rojo-base.md). Serv
 1. Reduce heat to low and swirl in butter until glossy.
 2. Return shrimp and any juices to the pan. Toss 1–2 minutes until just opaque through.
 3. Off heat, squeeze in lime juice. Taste and adjust salt — it likely needs little or none.
-4. Top with cilantro and serve immediately with lime wedges, [Arroz Rojo](arroz-rojo.md) or white rice, and warm tortillas.
+4. Top with cilantro and serve immediately with lime wedges, [Arroz Rojo](../testing/arroz-rojo.md) or white rice, and warm tortillas.
