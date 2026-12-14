@@ -39,7 +39,7 @@ Where we shop:
 - **Everett Farmers Market:** Sundays, roughly May through October.
 - **Safeway and Costco:** fine for storage crops (squash, cabbage, roots, onions, potatoes) and pantry items.
 
-Our grocery list is in Apple Reminders, which Claude can't write to. When we need ingredients, give a paste-ready list:
+Our grocery list is in Apple Reminders. In a Claude app chat, Claude can add items to it directly; a Claude Code session can't, so there give a paste-ready list instead:
 
 - one item per line in a plain code block (pasting multi-line text into Reminders makes one reminder per line)
 - pantry staples left out
