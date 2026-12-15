@@ -41,7 +41,7 @@ Heat the ghee in a wide pan over medium heat. Add the onion and cook 6–8 minut
 Add the turmeric, coriander, and chili and stir 30 seconds. Add the tomato paste and cook 2–3 minutes, stirring, until it darkens to brick red and the oil separates at the edges. Pour in the stock and scrape up the browned bits on the bottom of the pan.
 
 ### 3. Wilt the greens
-Add the chopped stems and cook 1–2 minutes. Add the leaves a handful at a time with the salt, cover, and cook 2–3 minutes until wilted. Uncover and simmer a few minutes more to cook off excess liquid, since amaranth and spinach both release a lot of water. It should be loose but not soupy.
+Add the chopped stems and cook 1–2 minutes. Add the leaves a handful at a time with the salt, cover, and cook 2–3 minutes until wilted. Move straight on to blending; the greens don't release enough liquid to need reducing.
 
 ### 4. Blend
 Take the pan off the heat and hit it with a stick blender until mostly smooth, leaving some texture. Or blitz half in the blender and stir it back in.
@@ -54,4 +54,4 @@ Serve hot with rice or flatbread and a protein on the side. To reheat leftovers,
 
 ## Notes
 - **Greens:** red spinach (amaranth) was the first cook, but any cooking greens work. Tougher greens like mustard or collards need a few more minutes in step 3.
-- **Test log:** first cook (Dec 2026) with red spinach was excellent. The tomato paste, staged spices, stock deglaze, blending, and yogurt-and-butter finish all worked, and it needed aggressive seasoning. No lemon on hand. Next cook: add the lemon and see whether it lifts the dish.
+- **Test log:** first cook (Dec 2026) with red spinach was excellent. The tomato paste, staged spices, stock deglaze, blending, and yogurt-and-butter finish all worked, and it needed aggressive seasoning. The greens didn't dump liquid, so there's no reducing simmer after wilting. No lemon on hand. Next cook: add the lemon and see whether it lifts the dish.
