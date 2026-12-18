@@ -6,13 +6,13 @@ _Original recipe: thin-sliced beef smeared with red miso, each slice scrunched i
 
 ### Beef
 - 450 g / 1 lb sukiyaki-cut beef (thin-sliced ribeye or chuck)
-- 108 g / 6 tbsp red miso, straight from the tub
+- 108 g / 6 tbsp red miso, straight from the tub (pull it from the fridge when you start; it spreads more easily at room temperature)
 
 ### Quick Pickled Cucumber
 - 1 English cucumber, halved, or 2–3 Persian cucumbers, thinly sliced
+- 3 g / 1 tsp salt
 - 60 mL / ¼ cup rice vinegar
 - 8 g / 2 tsp sugar
-- 3 g / 1 tsp salt
 
 ### To Serve
 - 200 g / 1 cup short-grain rice (dry)
@@ -26,16 +26,22 @@ _Original recipe: thin-sliced beef smeared with red miso, each slice scrunched i
 ## Method
 
 ### 1. Pickle the cucumber
-Do this first so the pickles get at least 30 minutes. Toss the cucumber with the vinegar, sugar, and salt in a small bowl and let it sit while you do everything else, tossing once or twice. Drain before serving.
+Do this first. Toss the sliced cucumber with the salt and let it sit 10–15 minutes, until it's limp and sitting in its own water. Squeeze it hard by the handful and pour off the water; don't rinse. Toss with the vinegar and sugar and let it sit while you do everything else, at least 20 minutes, tossing once or twice. Drain before serving. Salting first pulls out the water that would otherwise dilute the vinegar.
 
 ### 2. Start the rice
 Get the rice going in the rice cooker so it's ready when the beef comes out.
 
-### 3. Miso the beef
-Line a sheet pan with foil. Lay out the beef slices and smear a thick layer of miso on each one, using all of it. Don't thin it. The beef should taste too salty on its own, because it's seasoning the rice, lettuce, and vegetables around it.
+### 3. Miso and clump the beef
+Line a sheet pan with foil and work right on it, one slice at a time, so the foil catches the mess:
 
-### 4. Clump and broil
-Scrunch each slice loosely into its own little clump and set them on the pan, so 12 slices make 12 clumps. Don't pile several slices together. Each clump browns at the edges while its middle stays tender. Broil on high with the rack 4–6" (10–15 cm) below the element for about 6 minutes, rotating the pan halfway through, until the edges are dark and charred in spots. No need to flip. Watch the last minute or so: miso can go from browned to burnt quickly.
+1. Lay a slice flat on the foil.
+2. Spread a thick layer of miso over the top with an offset spatula, butter knife, or the back of a spoon. Don't thin it.
+3. Scrunch the slice loosely into its own little clump with chopsticks or tongs and move it to its spot on the pan.
+
+One slice makes one clump, so 12 slices make 12 clumps; don't pile slices together. Use all of the miso. The beef should taste too salty on its own, because it's seasoning the rice, lettuce, and vegetables around it.
+
+### 4. Broil
+Broil on high with the rack 4–6" (10–15 cm) below the element for about 6 minutes, rotating the pan halfway through, until the edges are dark and charred in spots. No need to flip. Watch the last minute or so: miso can go from browned to burnt quickly.
 
 ### 5. Assemble
 Spoon rice into a lettuce leaf, then add a clump or two of beef, some pickled cucumber, carrot, scallions, and a shiso leaf if you have them. Fold it up and eat with your hands.
@@ -46,5 +52,5 @@ Spoon rice into a lettuce leaf, then add a clump or two of beef, some pickled cu
 - **Test log:**
     - First cook (Dec 2026):
         - **Worked:** one clump per slice (the draft wrongly said piles of 3–4; fixed). Broiling 6 minutes, rotating the pan halfway, gave well-browned clumps with charred spots and no burning.
-        - **Changed:** 2 tbsp miso + 1 tbsp mirin didn't cover 1 lb, so it took double. Even then, thinned with mirin and spread thin, the beef tasted seasoned on its own but the wraps ate bland and needed salt at the table. Earlier cooks with an aggressive layer of straight miso were better, so the recipe now uses 6 tbsp straight red miso, spread thick, and no mirin. The pickles weren't nearly pickly enough, so the brine is doubled (¼ cup vinegar, 2 tsp sugar, 1 tsp salt) and they get at least 30 minutes.
-        - **Next cook:** check whether the wraps are seasoned without table salt, and whether the pickles are sharp enough. If they're still mild, salt the cucumber and squeeze out the water before it goes into the vinegar.
+        - **Changed:** 2 tbsp miso + 1 tbsp mirin didn't cover 1 lb, so it took double. Even then, thinned with mirin and spread thin, the beef tasted seasoned on its own but the wraps ate bland and needed salt at the table. Earlier cooks with an aggressive layer of straight miso were better, so the recipe now uses 6 tbsp straight red miso, spread thick, and no mirin. The pickles weren't nearly pickly enough, so the cucumber is now salted and squeezed first, then goes into double the vinegar and sugar (¼ cup vinegar, 2 tsp sugar) for at least 20 minutes. Spreading straight miso by hand was messy on earlier cooks, so it's now spread with a spatula or spoon and the slices are scrunched with chopsticks or tongs, all on the foil.
+        - **Next cook:** check whether the wraps are seasoned without table salt, whether the salted pickles are sharp enough, and whether spreading the miso with a spatula keeps it tidy.
