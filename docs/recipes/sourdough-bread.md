@@ -6,11 +6,11 @@ _Adapted from KingArthurBaking.com._
 
 ### Dough
 
-- Ripe (fed) sourdough starter: 1 cup (227 g)
-- Lukewarm water: 1¾ cups (397 g)
-- Bread flour: 5 cups (600 g)
-- Salt: 2 tablespoons (18 g)
-- Diastatic malt powder (optional): 2 teaspoons
+- 227 g / 1 cup ripe (fed) sourdough starter
+- 397 g / 1¾ cups lukewarm water
+- 600 g / 5 cups bread flour
+- 18 g / 2 tbsp salt
+- 6 g / 2 tsp diastatic malt powder (optional)
 
 ---
 
