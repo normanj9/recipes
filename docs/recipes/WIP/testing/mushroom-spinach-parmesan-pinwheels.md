@@ -42,7 +42,7 @@ On a lightly floured surface, roll each pastry sheet to 10 x 12 inches. Spread h
 Freeze the logs seam side down for 20 minutes, until firm but sliceable. Cut each into 16 slices, about ¾ inch thick, with a serrated knife.
 
 ### 6. Bake
-Heat the oven to 375°F / 190°C, or 350°F / 175°C convection. Lay the slices flat on two parchment-lined sheet pans, 2 inches apart, with the loose ends tucked under. Brush with egg wash and top with the remaining Parmesan. Bake about 30 minutes, swapping the pans halfway, until deep golden with crisp bottoms. The outside browns before the middle cooks, so tear open a large one to check: the inner layers should be opaque, separate, and dry, not translucent or gummy. If the tops darken first, lay foil loosely over them.
+Heat the oven to 375°F / 190°C, or 350°F / 175°C convection. Lay the slices flat on two parchment-lined sheet pans, 2 inches apart, with the loose ends tucked under. Brush with egg wash and top with the remaining Parmesan. Bake about 30 minutes, swapping the pans halfway, until deep golden with crisp bottoms and 200°F / 93°C in the center of the thickest one. The outside browns before the middle cooks, so go by temperature, not color. Torn open, the inner layers should be opaque, separate, and dry, not translucent or gummy. If the tops darken first, lay foil loosely over them.
 
 ### 7. Serve
 Cool 5 to 10 minutes, since the filling stays hot. Serve warm.
@@ -51,4 +51,4 @@ Cool 5 to 10 minutes, since the filling stays hot. Serve warm.
 - **Make ahead:** Wrap the unsliced logs and refrigerate up to 24 hours, then slice and bake.
 - **Reheat:** From the fridge, 350°F / 175°C, or 325°F / 165°C convection, for about 12 minutes, until crisp and 165°F / 74°C in the center. Don't microwave.
 - **Dried thyme:** Use 1 g / 1 tsp.
-- **Test log:** first cook (Dec 2026) made 25 pinwheels at ¾ inch, not 32. Baked at 375°F convection for about 23 minutes, they browned well and held their spirals, but the inner pastry was still doughy. Changed: oven down 25°F and the bake up to about 30 minutes, not yet tested. Next cook: check that the middle is cooked through at the new temperature and time, the salt level, and the yield with the sheets rolled to the full 10 x 12 inches.
+- **Test log:** first cook (Dec 2026) made 25 pinwheels at ¾ inch, not 32. Baked at 375°F convection for about 23 minutes, they browned well and held their spirals, but the inner pastry was still doughy. Changed: oven down 25°F and the bake up to about 30 minutes, with a 200°F center as the doneness target, not yet tested. Next cook: check that the middle is cooked through at 200°F and how long that takes, the salt level, and the yield with the sheets rolled to the full 10 x 12 inches.
